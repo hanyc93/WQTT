@@ -1,0 +1,3651 @@
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Connected to WQTT broker
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 1
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 1
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 1
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 1
+Published: PUB:topic1:Hello from client 1 msg 1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 1
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:12
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 1
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 2
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 2
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 2
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 2
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 2
+Published: PUB:topic1:Hello from client 1 msg 2
+[From WQTT broker] PUBACK:topic1
+Elapsed:223
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 2
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 3
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 3
+Published: PUB:topic1:Hello from client 1 msg 3
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 3
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:13
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 3
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 3
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 3
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 4
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 4
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 4
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 4
+Published: PUB:topic1:Hello from client 1 msg 4
+[From WQTT broker] PUBACK:topic1
+Elapsed:74
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 4
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 4
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 5
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 5
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 5
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 5
+Published: PUB:topic1:Hello from client 1 msg 5
+[From WQTT broker] PUBACK:topic1
+Elapsed:54
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 5
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 5
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 6
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 6
+Published: PUB:topic1:Hello from client 1 msg 6
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 6
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUBACK:topic1
+Elapsed:13
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 6
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 6
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 6
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 7
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 7
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 7
+Published: PUB:topic1:Hello from client 1 msg 7
+[From WQTT broker] PUBACK:topic1
+Elapsed:13
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 7
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 7
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 7
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 8
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 8
+Published: PUB:topic1:Hello from client 1 msg 8
+[From WQTT broker] PUBACK:topic1
+Elapsed:164
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 8
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 8
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 8
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 8
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 9
+Published: PUB:topic1:Hello from client 1 msg 9
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 9
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 9
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 9
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 9
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 9
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 10
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 10
+Published: PUB:topic1:Hello from client 1 msg 10
+[From WQTT broker] PUBACK:topic1
+Elapsed:44
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 10
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 10
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 10
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 10
+[To WQTT broker] PUBACK:topic5
+Restarting ESP...
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1344
+load:0x40078000,len:13964
+load:0x40080400,len:3600
+entry 0x400805f0
+Connecting to Networking_Lab
+Connected to Wi-Fi
+Gateway: 192.168.77.1
+Connecting to server 192.168.77.2
+Connected to WQTT broker
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 10
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 10
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 10
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 10
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 10
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 11
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 11
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 11
+Published: PUB:topic1:Hello from client 1 msg 11
+[From WQTT broker] PUBACK:topic1
+Elapsed:22
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 11
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 11
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 11
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 12
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 12
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 12
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 12
+Published: PUB:topic1:Hello from client 1 msg 12
+[From WQTT broker] PUBACK:topic1
+Elapsed:43
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 12
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 12
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 13
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 13
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 13
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 13
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 13
+Published: PUB:topic1:Hello from client 1 msg 13
+[From WQTT broker] PUBACK:topic1
+Elapsed:24
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 13
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 14
+Published: PUB:topic1:Hello from client 1 msg 14
+[From WQTT broker] PUBACK:topic1
+Elapsed:24
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 14
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 14
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 14
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 14
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 14
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 15
+Published: PUB:topic1:Hello from client 1 msg 15
+[From WQTT broker] PUBACK:topic1
+Elapsed:21
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 15
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 15
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 15
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 15
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 15
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 16
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 16
+Published: PUB:topic1:Hello from client 1 msg 16
+[From WQTT broker] PUBACK:topic1
+Elapsed:213
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 16
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 16
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 16
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 16
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 17
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 17
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 17
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 17
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 17
+Published: PUB:topic1:Hello from client 1 msg 17
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 17
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 18
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 18
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 18
+Published: PUB:topic1:Hello from client 1 msg 18
+[From WQTT broker] PUBACK:topic1
+Elapsed:204
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 18
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 18
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 18
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 19
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 19
+Published: PUB:topic1:Hello from client 1 msg 19
+[From WQTT broker] PUBACK:topic1
+Elapsed:24
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 19
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 19
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 19
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 19
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 20
+Published: PUB:topic1:Hello from client 1 msg 20
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 20
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 20
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 20
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 20
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 20
+[To WQTT broker] PUBACK:topic5
+Restarting ESP...
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1344
+load:0x40078000,len:13964
+load:0x40080400,len:3600
+entry 0x400805f0
+Connecting to Networking_Lab
+Connected to Wi-Fi
+Gateway: 192.168.77.1
+Connecting to server 192.168.77.2
+Connected to WQTT broker
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 21
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 21
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 21
+Published: PUB:topic1:Hello from client 1 msg 21
+[From WQTT broker] PUBACK:topic1
+Elapsed:104
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 21
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 21
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 21
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 22
+Published: PUB:topic1:Hello from client 1 msg 22
+[From WQTT broker] PUBACK:topic1
+Elapsed:54
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 22
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 22
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 22
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 22
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 22
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 23
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 23
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 23
+Published: PUB:topic1:Hello from client 1 msg 23
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 23
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 23
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 23
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 24
+Published: PUB:topic1:Hello from client 1 msg 24
+[From WQTT broker] PUBACK:topic1
+Elapsed:24
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 24
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 24
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 24
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 24
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 24
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 25
+Published: PUB:topic1:Hello from client 1 msg 25
+[From WQTT broker] NACK
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 25
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 25
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 25
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 25
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 25
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 25
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 26
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 26
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 26
+Published: PUB:topic1:Hello from client 1 msg 26
+[From WQTT broker] PUBACK:topic1
+Elapsed:63
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 26
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 26
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 26
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 27
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 27
+Published: PUB:topic1:Hello from client 1 msg 27
+[From WQTT broker] PUBACK:topic1
+Elapsed:154
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 27
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 27
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 27
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 27
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 28
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 28
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 28
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 28
+Published: PUB:topic1:Hello from client 1 msg 28
+[From WQTT broker] PUBACK:topic1
+Elapsed:24
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 28
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 28
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 29
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 29
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 29
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 29
+Published: PUB:topic1:Hello from client 1 msg 29
+[From WQTT broker] PUBACK:topic1
+Elapsed:184
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 29
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 29
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 30
+Published: PUB:topic1:Hello from client 1 msg 30
+[From WQTT broker] PUBACK:topic1
+Elapsed:44
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 30
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 30
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 30
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 30
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 30
+[To WQTT broker] PUBACK:topic4
+Restarting ESP...
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1344
+load:0x40078000,len:13964
+load:0x40080400,len:3600
+entry 0x400805f0
+Connecting to Networking_Lab
+Connected to Wi-Fi
+Gateway: 192.168.77.1
+Connecting to server 192.168.77.2
+Connected to WQTT broker
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 31
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 31
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 31
+Published: PUB:topic1:Hello from client 1 msg 31
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 31
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 31
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 31
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 32
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 32
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 32
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 32
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 32
+Published: PUB:topic1:Hello from client 1 msg 32
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 32
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 33
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 33
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 33
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 33
+Published: PUB:topic1:Hello from client 1 msg 33
+[From WQTT broker] PUBACK:topic1
+Elapsed:54
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 33
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 33
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 34
+Published: PUB:topic1:Hello from client 1 msg 34
+[From WQTT broker] PUBACK:topic1
+Elapsed:74
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 34
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 34
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 34
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 34
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 34
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 35
+Published: PUB:topic1:Hello from client 1 msg 35
+[From WQTT broker] PUBACK:topic1
+Elapsed:214
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 35
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 35
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 35
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 35
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 35
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 36
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 36
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 36
+Published: PUB:topic1:Hello from client 1 msg 36
+[From WQTT broker] PUBACK:topic1
+Elapsed:213
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 36
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 36
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 36
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 37
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 37
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 37
+Published: PUB:topic1:Hello from client 1 msg 37
+[From WQTT broker] PUBACK:topic1
+Elapsed:54
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 37
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 37
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 37
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 38
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 38
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 38
+Published: PUB:topic1:Hello from client 1 msg 38
+[From WQTT broker] PUBACK:topic1
+Elapsed:204
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 38
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 38
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 38
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 39
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 39
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 39
+Published: PUB:topic1:Hello from client 1 msg 39
+[From WQTT broker] PUBACK:topic1
+Elapsed:24
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 39
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 39
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 39
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 40
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 40
+Published: PUB:topic1:Hello from client 1 msg 40
+[From WQTT broker] PUBACK:topic1
+Elapsed:174
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 40
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 40
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 40
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 40
+[To WQTT broker] PUBACK:topic2
+Restarting ESP...
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1344
+load:0x40078000,len:13964
+load:0x40080400,len:3600
+entry 0x400805f0
+Connecting to Networking_Lab
+Connected to Wi-Fi
+Gateway: 192.168.77.1
+Connecting to server 192.168.77.2
+Connected to WQTT broker
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 40
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 40
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 40
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 40
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 40
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+Disconnected from WQTT broker
+Connected to WQTT broker
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 40
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 40
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 40
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 41
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 41
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 42
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 42
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 42
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 42
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 43
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 43
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 43
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 43
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 44
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 44
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 44
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 44
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 45
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 45
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 45
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 45
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 46
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 46
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 46
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 46
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 47
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 47
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 47
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 47
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 48
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 48
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 48
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 48
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 49
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 49
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 49
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 49
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 50
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 50
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 50
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 50
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 51
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 51
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 51
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 41
+Published: PUB:topic1:Hello from client 1 msg 41
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 51
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUBACK:topic1
+Elapsed:183
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 41
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 52
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 52
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 42
+Published: PUB:topic1:Hello from client 1 msg 42
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 52
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUBACK:topic1
+Elapsed:113
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 42
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 52
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 53
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 53
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 53
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 43
+Published: PUB:topic1:Hello from client 1 msg 43
+[From WQTT broker] PUBACK:topic1
+Elapsed:184
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 43
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 53
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 54
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 54
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 54
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 44
+Published: PUB:topic1:Hello from client 1 msg 44
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 44
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 54
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 45
+Published: PUB:topic1:Hello from client 1 msg 45
+[From WQTT broker] PUBACK:topic1
+Elapsed:64
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 45
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 55
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 55
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 55
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 55
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 56
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 56
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 56
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 46
+Published: PUB:topic1:Hello from client 1 msg 46
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 46
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 56
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 57
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 47
+Published: PUB:topic1:Hello from client 1 msg 47
+[From WQTT broker] PUBACK:topic1
+Elapsed:24
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 47
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 57
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 57
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 57
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 58
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 48
+Published: PUB:topic1:Hello from client 1 msg 48
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 58
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUBACK:topic1
+Elapsed:11
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 48
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 58
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 58
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 59
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 59
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 49
+Published: PUB:topic1:Hello from client 1 msg 49
+[From WQTT broker] PUBACK:topic1
+Elapsed:195
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 49
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 59
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 59
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 60
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 50
+Published: PUB:topic1:Hello from client 1 msg 50
+[From WQTT broker] PUBACK:topic1
+Elapsed:144
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 50
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 60
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 60
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 60
+[To WQTT broker] PUBACK:topic2
+Restarting ESP...
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1344
+load:0x40078000,len:13964
+load:0x40080400,len:3600
+entry 0x400805f0
+Connecting to Networking_Lab
+Connected to Wi-Fi
+Gateway: 192.168.77.1
+Connecting to server 192.168.77.2
+Connected to WQTT broker
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 61
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 61
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 51
+Published: PUB:topic1:Hello from client 1 msg 51
+[From WQTT broker] PUBACK:topic1
+Elapsed:214
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 51
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 61
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 61
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 62
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 62
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 62
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 52
+Published: PUB:topic1:Hello from client 1 msg 52
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 52
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 62
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 63
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 63
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 63
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 63
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 53
+Published: PUB:topic1:Hello from client 1 msg 53
+[From WQTT broker] PUBACK:topic1
+Elapsed:62
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 53
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 54
+Published: PUB:topic1:Hello from client 1 msg 54
+[From WQTT broker] PUBACK:topic1
+Elapsed:54
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 54
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 64
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 64
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 64
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 64
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 55
+Published: PUB:topic1:Hello from client 1 msg 55
+[From WQTT broker] NACK
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 55
+[From WQTT broker] PUBACK:topic1
+Elapsed:193
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 55
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 65
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 65
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 65
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 65
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 66
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 66
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 66
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 56
+Published: PUB:topic1:Hello from client 1 msg 56
+[From WQTT broker] PUBACK:topic1
+Elapsed:24
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 56
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 66
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 67
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 67
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 57
+Published: PUB:topic1:Hello from client 1 msg 57
+[From WQTT broker] PUBACK:topic1
+Elapsed:204
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 57
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 67
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 67
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 68
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 58
+Published: PUB:topic1:Hello from client 1 msg 58
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 68
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUBACK:topic1
+Elapsed:33
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 58
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 68
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 68
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 69
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 69
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 69
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 69
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 59
+Published: PUB:topic1:Hello from client 1 msg 59
+[From WQTT broker] PUBACK:topic1
+Elapsed:26
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 59
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 70
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 70
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 70
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 70
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 60
+Published: PUB:topic1:Hello from client 1 msg 60
+[From WQTT broker] PUBACK:topic1
+Elapsed:24
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 60
+[To WQTT broker] PUBACK:topic1
+Restarting ESP...
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1344
+load:0x40078000,len:13964
+load:0x40080400,len:3600
+entry 0x400805f0
+Connecting to Networking_Lab
+Connected to Wi-Fi
+Gateway: 192.168.77.1
+Connecting to server 192.168.77.2
+Connected to WQTT broker
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 61
+Published: PUB:topic1:Hello from client 1 msg 61
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 71
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:52
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 61
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 71
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 71
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 71
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 62
+Published: PUB:topic1:Hello from client 1 msg 62
+[From WQTT broker] PUBACK:topic1
+Elapsed:53
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 62
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 72
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 72
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 72
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 72
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 73
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 73
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 73
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 63
+Published: PUB:topic1:Hello from client 1 msg 63
+[From WQTT broker] PUBACK:topic1
+Elapsed:33
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 63
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 73
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 74
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 74
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 74
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 74
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 64
+Published: PUB:topic1:Hello from client 1 msg 64
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 64
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 65
+Published: PUB:topic1:Hello from client 1 msg 65
+[From WQTT broker] PUBACK:topic1
+Elapsed:63
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 65
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 75
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 75
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 75
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 75
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 66
+Published: PUB:topic1:Hello from client 1 msg 66
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 76
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 76
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUBACK:topic1
+Elapsed:12
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 66
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 76
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 76
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 77
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 77
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 77
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 67
+Published: PUB:topic1:Hello from client 1 msg 67
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 77
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUBACK:topic1
+Elapsed:93
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 67
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 68
+Published: PUB:topic1:Hello from client 1 msg 68
+[From WQTT broker] NACK
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 68
+[From WQTT broker] PUBACK:topic1
+Elapsed:12
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 68
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 78
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 78
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 78
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 78
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 79
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 79
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 69
+Published: PUB:topic1:Hello from client 1 msg 69
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 79
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 79
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUBACK:topic1
+Elapsed:53
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 69
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 80
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 80
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 80
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 70
+Published: PUB:topic1:Hello from client 1 msg 70
+[From WQTT broker] PUBACK:topic1
+Elapsed:81
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 70
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 80
+[To WQTT broker] PUBACK:topic4
+Restarting ESP...
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1344
+load:0x40078000,len:13964
+load:0x40080400,len:3600
+entry 0x400805f0
+Connecting to Networking_Lab
+Connected to Wi-Fi
+Gateway: 192.168.77.1
+Connecting to server 192.168.77.2
+Connected to WQTT broker
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 81
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 81
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 71
+Published: PUB:topic1:Hello from client 1 msg 71
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 81
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 81
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:13
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 71
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 72
+Published: PUB:topic1:Hello from client 1 msg 72
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 82
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 82
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:52
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 72
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 82
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 82
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 83
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 83
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 83
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 73
+Published: PUB:topic1:Hello from client 1 msg 73
+[From WQTT broker] PUBACK:topic1
+Elapsed:223
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 73
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 83
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 84
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 84
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 84
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 84
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 74
+Published: PUB:topic1:Hello from client 1 msg 74
+[From WQTT broker] PUBACK:topic1
+Elapsed:24
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 74
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 85
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 85
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 85
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 75
+Published: PUB:topic1:Hello from client 1 msg 75
+[From WQTT broker] PUBACK:topic1
+Elapsed:204
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 75
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 85
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 76
+Published: PUB:topic1:Hello from client 1 msg 76
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 86
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUBACK:topic1
+Elapsed:12
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 76
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 86
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 86
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 86
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 87
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 87
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 87
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 77
+Published: PUB:topic1:Hello from client 1 msg 77
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 77
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 87
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 88
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 88
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 88
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 78
+Published: PUB:topic1:Hello from client 1 msg 78
+[From WQTT broker] PUBACK:topic1
+Elapsed:184
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 78
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 88
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 89
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 89
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 79
+Published: PUB:topic1:Hello from client 1 msg 79
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 89
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 89
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:12
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 79
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 90
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 90
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 90
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 80
+Published: PUB:topic1:Hello from client 1 msg 80
+[From WQTT broker] PUBACK:topic1
+Elapsed:223
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 80
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 90
+[To WQTT broker] PUBACK:topic4
+Restarting ESP...
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1344
+load:0x40078000,len:13964
+load:0x40080400,len:3600
+entry 0x400805f0
+Connecting to Networking_Lab
+Connected to Wi-Fi
+Gateway: 192.168.77.1
+Connecting to server 192.168.77.2
+Connected to WQTT broker
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] NACK
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 91
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 81
+Published: PUB:topic1:Hello from client 1 msg 81
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 81
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 91
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 91
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 91
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 92
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 82
+Published: PUB:topic1:Hello from client 1 msg 82
+[From WQTT broker] PUBACK:topic1
+Elapsed:13
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 82
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 92
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 92
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 92
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 93
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 93
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 93
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 93
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 83
+Published: PUB:topic1:Hello from client 1 msg 83
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 83
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 94
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 94
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 94
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 84
+Published: PUB:topic1:Hello from client 1 msg 84
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 94
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:12
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 84
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 85
+Published: PUB:topic1:Hello from client 1 msg 85
+[From WQTT broker] PUBACK:topic1
+Elapsed:33
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 85
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 95
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 95
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 95
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 95
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 96
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 96
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 86
+Published: PUB:topic1:Hello from client 1 msg 86
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 96
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 86
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 96
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 87
+Published: PUB:topic1:Hello from client 1 msg 87
+[From WQTT broker] PUBACK:topic1
+Elapsed:154
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 87
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 97
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 97
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 97
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 97
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 88
+Published: PUB:topic1:Hello from client 1 msg 88
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 98
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUBACK:topic1
+Elapsed:203
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 88
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 98
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 98
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 98
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 99
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 99
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 89
+Published: PUB:topic1:Hello from client 1 msg 89
+[From WQTT broker] PUBACK:topic1
+Elapsed:53
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 89
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 99
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 99
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 100
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 100
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 100
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 90
+Published: PUB:topic1:Hello from client 1 msg 90
+[From WQTT broker] PUBACK:topic1
+Elapsed:22
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 90
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 100
+[To WQTT broker] PUBACK:topic5
+Restarting ESP...
+ets Jun  8 2016 00:22:57
+
+rst:0x5 (DEEPSLEEP_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1344
+load:0x40078000,len:13964
+load:0x40080400,len:3600
+entry 0x400805f0
+Connecting to Networking_Lab
+Connected to Wi-Fi
+Gateway: 192.168.77.1
+Connecting to server 192.168.77.2
+Connected to WQTT broker
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[To WQTT broker] SUB:topic1
+[To WQTT broker] SUB:topic2
+[To WQTT broker] SUB:topic3
+[To WQTT broker] SUB:topic4
+[To WQTT broker] SUB:topic5
+[From WQTT broker] NACK
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 90
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 100
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 100
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 100
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 100
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] SUBACK:topic1
+[From WQTT broker] SUBACK:topic2
+[From WQTT broker] SUBACK:topic3
+[From WQTT broker] SUBACK:topic4
+[From WQTT broker] SUBACK:topic5
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 101
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 101
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 101
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 91
+Published: PUB:topic1:Hello from client 1 msg 91
+[From WQTT broker] PUBACK:topic1
+Elapsed:41
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 91
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 101
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 102
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 102
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 102
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 92
+Published: PUB:topic1:Hello from client 1 msg 92
+[From WQTT broker] PUBACK:topic1
+Elapsed:234
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 92
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 102
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 103
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 103
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 93
+Published: PUB:topic1:Hello from client 1 msg 93
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 103
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUBACK:topic1
+Elapsed:62
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 93
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 103
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 104
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 94
+Published: PUB:topic1:Hello from client 1 msg 94
+[From WQTT broker] PUBACK:topic1
+Elapsed:214
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 94
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 104
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 104
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 104
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 105
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 105
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 95
+Published: PUB:topic1:Hello from client 1 msg 95
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 105
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUBACK:topic1
+Elapsed:13
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 95
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 105
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 106
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 96
+Published: PUB:topic1:Hello from client 1 msg 96
+[From WQTT broker] PUBACK:topic1
+Elapsed:174
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 96
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 106
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 106
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 106
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 97
+Published: PUB:topic1:Hello from client 1 msg 97
+[From WQTT broker] PUBACK:topic1
+Elapsed:185
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 97
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 107
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 107
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 107
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 107
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 108
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 108
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 98
+Published: PUB:topic1:Hello from client 1 msg 98
+[From WQTT broker] PUBACK:topic1
+Elapsed:62
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 98
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 108
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 108
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 109
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 109
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 109
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 99
+Published: PUB:topic1:Hello from client 1 msg 99
+[From WQTT broker] PUBACK:topic1
+Elapsed:184
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 99
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 109
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 110
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 110
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 110
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 100
+Published: PUB:topic1:Hello from client 1 msg 100
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 100
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 110
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 101
+Published: PUB:topic1:Hello from client 1 msg 101
+[From WQTT broker] PUBACK:topic1
+Elapsed:204
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 101
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 111
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 111
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 111
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 111
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 112
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 112
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 102
+Published: PUB:topic1:Hello from client 1 msg 102
+[From WQTT broker] PUBACK:topic1
+Elapsed:22
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 102
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 112
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 112
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 113
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 103
+Published: PUB:topic1:Hello from client 1 msg 103
+[From WQTT broker] PUBACK:topic1
+Elapsed:113
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 103
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 113
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 113
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 113
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 114
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 104
+Published: PUB:topic1:Hello from client 1 msg 104
+[From WQTT broker] PUBACK:topic1
+Elapsed:154
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 104
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 114
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 114
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 114
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 105
+Published: PUB:topic1:Hello from client 1 msg 105
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 105
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 115
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 115
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 115
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 115
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 116
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 116
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 116
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 106
+Published: PUB:topic1:Hello from client 1 msg 106
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 106
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 116
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 107
+Published: PUB:topic1:Hello from client 1 msg 107
+[From WQTT broker] PUBACK:topic1
+Elapsed:164
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 107
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 117
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 117
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 117
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 117
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 118
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 118
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 108
+Published: PUB:topic1:Hello from client 1 msg 108
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 108
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 118
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 118
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 119
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 119
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 109
+Published: PUB:topic1:Hello from client 1 msg 109
+[From WQTT broker] PUBACK:topic1
+Elapsed:33
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 109
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 119
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 119
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 120
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 120
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 110
+Published: PUB:topic1:Hello from client 1 msg 110
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 110
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 120
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 120
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 121
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 111
+Published: PUB:topic1:Hello from client 1 msg 111
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 121
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:42
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 111
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 121
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 121
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 122
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 122
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 122
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 112
+Published: PUB:topic1:Hello from client 1 msg 112
+[From WQTT broker] PUBACK:topic1
+Elapsed:22
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 112
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 122
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 123
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 123
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 123
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 123
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 113
+Published: PUB:topic1:Hello from client 1 msg 113
+[From WQTT broker] PUBACK:topic1
+Elapsed:22
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 113
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 114
+Published: PUB:topic1:Hello from client 1 msg 114
+[From WQTT broker] PUBACK:topic1
+Elapsed:184
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 114
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 124
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 124
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 124
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 124
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 125
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 125
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 115
+Published: PUB:topic1:Hello from client 1 msg 115
+[From WQTT broker] PUBACK:topic1
+Elapsed:83
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 115
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 125
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 125
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 126
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 126
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 116
+Published: PUB:topic1:Hello from client 1 msg 116
+[From WQTT broker] PUBACK:topic1
+Elapsed:184
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 116
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 126
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 126
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 127
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 127
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 127
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 117
+Published: PUB:topic1:Hello from client 1 msg 117
+[From WQTT broker] PUBACK:topic1
+Elapsed:53
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 117
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 127
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 128
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 128
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 118
+Published: PUB:topic1:Hello from client 1 msg 118
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 118
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 128
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 128
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 119
+Published: PUB:topic1:Hello from client 1 msg 119
+[From WQTT broker] PUBACK:topic1
+Elapsed:34
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 119
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 129
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 129
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 129
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 129
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 130
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 120
+Published: PUB:topic1:Hello from client 1 msg 120
+[From WQTT broker] PUBACK:topic1
+Elapsed:164
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 120
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 130
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 130
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 130
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 121
+Published: PUB:topic1:Hello from client 1 msg 121
+[From WQTT broker] PUBACK:topic1
+Elapsed:83
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 121
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 131
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 131
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 131
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 131
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 132
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 132
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 132
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 132
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 122
+Published: PUB:topic1:Hello from client 1 msg 122
+[From WQTT broker] PUBACK:topic1
+Elapsed:43
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 122
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 133
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 133
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 123
+Published: PUB:topic1:Hello from client 1 msg 123
+[From WQTT broker] PUBACK:topic1
+Elapsed:13
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 123
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 133
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 133
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 134
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 134
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 124
+Published: PUB:topic1:Hello from client 1 msg 124
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 134
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:12
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 124
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 134
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 135
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 135
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 135
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 135
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 125
+Published: PUB:topic1:Hello from client 1 msg 125
+[From WQTT broker] PUBACK:topic1
+Elapsed:43
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 125
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 126
+Published: PUB:topic1:Hello from client 1 msg 126
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 136
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:12
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 126
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 136
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 136
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 136
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 137
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 127
+Published: PUB:topic1:Hello from client 1 msg 127
+[From WQTT broker] PUBACK:topic1
+Elapsed:53
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 127
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 137
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 137
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 137
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 128
+Published: PUB:topic1:Hello from client 1 msg 128
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 138
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:214
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 128
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 138
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 138
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 138
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 139
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 139
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 129
+Published: PUB:topic1:Hello from client 1 msg 129
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 139
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 129
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 139
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 140
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 140
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 140
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 140
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 130
+Published: PUB:topic1:Hello from client 1 msg 130
+[From WQTT broker] PUBACK:topic1
+Elapsed:34
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 130
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 131
+Published: PUB:topic1:Hello from client 1 msg 131
+[From WQTT broker] PUBACK:topic1
+Elapsed:103
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 131
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 141
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 141
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 141
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 141
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 142
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 132
+Published: PUB:topic1:Hello from client 1 msg 132
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 132
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 142
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 142
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 142
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] NACK
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 133
+Published: PUB:topic1:Hello from client 1 msg 133
+[From WQTT broker] PUBACK:topic1
+Elapsed:174
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 133
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 143
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 143
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 143
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 143
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 144
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 144
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 144
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 144
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 134
+Published: PUB:topic1:Hello from client 1 msg 134
+[From WQTT broker] PUBACK:topic1
+Elapsed:114
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 134
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 145
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 145
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 145
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 145
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 135
+Published: PUB:topic1:Hello from client 1 msg 135
+[From WQTT broker] PUBACK:topic1
+Elapsed:296
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 135
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 146
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 146
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 146
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 146
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 136
+Published: PUB:topic1:Hello from client 1 msg 136
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 136
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 147
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 147
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 137
+Published: PUB:topic1:Hello from client 1 msg 137
+[From WQTT broker] PUBACK:topic1
+Elapsed:43
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 137
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 147
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 147
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 148
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 148
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 148
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 138
+Published: PUB:topic1:Hello from client 1 msg 138
+[From WQTT broker] PUBACK:topic1
+Elapsed:33
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 138
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 148
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 149
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 149
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 139
+Published: PUB:topic1:Hello from client 1 msg 139
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 139
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 149
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 149
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 150
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 140
+Published: PUB:topic1:Hello from client 1 msg 140
+[From WQTT broker] PUBACK:topic1
+Elapsed:53
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 140
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 150
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 150
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 150
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 151
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 151
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 151
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 141
+Published: PUB:topic1:Hello from client 1 msg 141
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 151
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUBACK:topic1
+Elapsed:193
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 141
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 152
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 152
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 142
+Published: PUB:topic1:Hello from client 1 msg 142
+[From WQTT broker] PUBACK:topic1
+Elapsed:53
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 142
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 152
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 152
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 153
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 153
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 143
+Published: PUB:topic1:Hello from client 1 msg 143
+[From WQTT broker] PUBACK:topic1
+Elapsed:53
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 143
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 153
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 153
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 144
+Published: PUB:topic1:Hello from client 1 msg 144
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 154
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:21
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 144
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 154
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 154
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 154
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 155
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 155
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 145
+Published: PUB:topic1:Hello from client 1 msg 145
+[From WQTT broker] PUBACK:topic1
+Elapsed:53
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 145
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 155
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 155
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 156
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 156
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 156
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 156
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 146
+Published: PUB:topic1:Hello from client 1 msg 146
+[From WQTT broker] PUBACK:topic1
+Elapsed:62
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 146
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 147
+Published: PUB:topic1:Hello from client 1 msg 147
+[From WQTT broker] PUBACK:topic1
+Elapsed:204
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 147
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 157
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 157
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 157
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 157
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 158
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 158
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 148
+Published: PUB:topic1:Hello from client 1 msg 148
+[From WQTT broker] PUBACK:topic1
+Elapsed:163
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 148
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 158
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 158
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 159
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 159
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 149
+Published: PUB:topic1:Hello from client 1 msg 149
+[From WQTT broker] PUBACK:topic1
+Elapsed:213
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 149
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 159
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 159
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 160
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 160
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 150
+Published: PUB:topic1:Hello from client 1 msg 150
+[From WQTT broker] PUBACK:topic1
+Elapsed:194
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 150
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 160
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 160
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 161
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 161
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 151
+Published: PUB:topic1:Hello from client 1 msg 151
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 161
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 161
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:22
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 151
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 152
+Published: PUB:topic1:Hello from client 1 msg 152
+[From WQTT broker] PUBACK:topic1
+Elapsed:83
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 152
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 162
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 162
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 162
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 162
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 163
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 153
+Published: PUB:topic1:Hello from client 1 msg 153
+[From WQTT broker] PUBACK:topic1
+Elapsed:114
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 153
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 163
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 163
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 163
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 164
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 164
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 154
+Published: PUB:topic1:Hello from client 1 msg 154
+[From WQTT broker] PUBACK:topic1
+Elapsed:22
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 154
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 164
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 164
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 155
+Published: PUB:topic1:Hello from client 1 msg 155
+[From WQTT broker] PUBACK:topic1
+Elapsed:73
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 155
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 165
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 165
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 165
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 165
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 166
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 156
+Published: PUB:topic1:Hello from client 1 msg 156
+[From WQTT broker] PUBACK:topic1
+Elapsed:14
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 156
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 166
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 166
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 166
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 157
+Published: PUB:topic1:Hello from client 1 msg 157
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 167
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUBACK:topic1
+Elapsed:11
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 157
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 167
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 167
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 167
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 168
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 168
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 168
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 158
+Published: PUB:topic1:Hello from client 1 msg 158
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 158
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 168
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 169
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 169
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 159
+Published: PUB:topic1:Hello from client 1 msg 159
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 169
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUBACK:topic1
+Elapsed:13
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 159
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 169
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 160
+Published: PUB:topic1:Hello from client 1 msg 160
+[From WQTT broker] PUBACK:topic1
+Elapsed:43
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 160
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 170
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 170
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 170
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 170
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 171
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 171
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 171
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 161
+Published: PUB:topic1:Hello from client 1 msg 161
+[From WQTT broker] PUBACK:topic1
+Elapsed:43
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 161
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 171
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 172
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 162
+Published: PUB:topic1:Hello from client 1 msg 162
+[From WQTT broker] PUBACK:topic1
+Elapsed:42
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 162
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 172
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 172
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 172
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 173
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 163
+Published: PUB:topic1:Hello from client 1 msg 163
+[From WQTT broker] PUBACK:topic1
+Elapsed:33
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 163
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 173
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 173
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 173
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 174
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 174
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 174
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 164
+Published: PUB:topic1:Hello from client 1 msg 164
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 164
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 174
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 175
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 175
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 175
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 175
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 165
+Published: PUB:topic1:Hello from client 1 msg 165
+[From WQTT broker] PUBACK:topic1
+Elapsed:74
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 165
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 176
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 176
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 166
+Published: PUB:topic1:Hello from client 1 msg 166
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 166
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 176
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 176
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 167
+Published: PUB:topic1:Hello from client 1 msg 167
+[From WQTT broker] PUBACK:topic1
+Elapsed:184
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 167
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 177
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 177
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 177
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 177
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 178
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 178
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 178
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 168
+Published: PUB:topic1:Hello from client 1 msg 168
+[From WQTT broker] PUBACK:topic1
+Elapsed:63
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 168
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 178
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 179
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 179
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 179
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 179
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 169
+Published: PUB:topic1:Hello from client 1 msg 169
+[From WQTT broker] PUBACK:topic1
+Elapsed:24
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 169
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 180
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 180
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 170
+Published: PUB:topic1:Hello from client 1 msg 170
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 180
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUBACK:topic1
+Elapsed:13
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 170
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 180
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 181
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 181
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 181
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 181
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 171
+Published: PUB:topic1:Hello from client 1 msg 171
+[From WQTT broker] PUBACK:topic1
+Elapsed:64
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 171
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 172
+Published: PUB:topic1:Hello from client 1 msg 172
+[From WQTT broker] NACK
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 182
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 182
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 182
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 172
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 172
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 182
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 183
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 183
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 183
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 173
+Published: PUB:topic1:Hello from client 1 msg 173
+[From WQTT broker] PUBACK:topic1
+Elapsed:33
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 173
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 183
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 184
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 174
+Published: PUB:topic1:Hello from client 1 msg 174
+[From WQTT broker] PUBACK:topic1
+Elapsed:204
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 174
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 184
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 184
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 184
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 185
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 185
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 185
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 175
+Published: PUB:topic1:Hello from client 1 msg 175
+[From WQTT broker] PUBACK:topic1
+Elapsed:33
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 175
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 185
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 186
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 186
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 176
+Published: PUB:topic1:Hello from client 1 msg 176
+[From WQTT broker] PUBACK:topic1
+Elapsed:33
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 176
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 186
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 186
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 187
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 177
+Published: PUB:topic1:Hello from client 1 msg 177
+[From WQTT broker] PUBACK:topic1
+Elapsed:184
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 177
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 187
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 187
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 187
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 188
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 188
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 178
+Published: PUB:topic1:Hello from client 1 msg 178
+[From WQTT broker] PUBACK:topic1
+Elapsed:32
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 178
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 188
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 188
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 189
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 189
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 189
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 179
+Published: PUB:topic1:Hello from client 1 msg 179
+[From WQTT broker] PUBACK:topic1
+Elapsed:24
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 179
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 189
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 190
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 190
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 190
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 180
+Published: PUB:topic1:Hello from client 1 msg 180
+[From WQTT broker] PUBACK:topic1
+Elapsed:53
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 180
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 190
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic0:hi
+[To WQTT broker] PUBACK:topic0
+=================================
+Publishing cycle started...
+Client ID: 1
+Number of Cycles: 10
+Publish Interval (ms): 5000
+=================================
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 191
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 181
+Published: PUB:topic1:Hello from client 1 msg 181
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 191
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 191
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUBACK:topic1
+Elapsed:13
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 181
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 191
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 192
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 192
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 192
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 182
+Published: PUB:topic1:Hello from client 1 msg 182
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 192
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUBACK:topic1
+Elapsed:13
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 182
+[To WQTT broker] PUBACK:topic1
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 183
+Published: PUB:topic1:Hello from client 1 msg 183
+[From WQTT broker] PUBACK:topic1
+Elapsed:204
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 183
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 193
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 193
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 193
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 193
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 194
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 194
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] NACK
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 194
+[To WQTT broker] PUBACK:topic5
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 184
+Published: PUB:topic1:Hello from client 1 msg 184
+[From WQTT broker] PUBACK:topic1
+Elapsed:194
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 184
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 194
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 195
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 195
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 195
+[To WQTT broker] PUBACK:topic2
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 185
+Published: PUB:topic1:Hello from client 1 msg 185
+[From WQTT broker] PUBACK:topic1
+Elapsed:23
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 185
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 195
+[To WQTT broker] PUBACK:topic3
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 186
+Published: PUB:topic1:Hello from client 1 msg 186
+[From WQTT broker] PUBACK:topic1
+Elapsed:244
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 186
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 196
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 196
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 196
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 196
+[To WQTT broker] PUBACK:topic4
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 197
+[To WQTT broker] PUBACK:topic3
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 187
+Published: PUB:topic1:Hello from client 1 msg 187
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 197
+[To WQTT broker] PUBACK:topic4
+[From WQTT broker] PUBACK:topic1
+Elapsed:13
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 187
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 197
+[To WQTT broker] PUBACK:topic2
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 197
+[To WQTT broker] PUBACK:topic5
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[From WQTT broker] PUB:topic4:Hello from client 4 msg 198
+[To WQTT broker] PUBACK:topic4
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 188
+Published: PUB:topic1:Hello from client 1 msg 188
+[From WQTT broker] PUBACK:topic1
+Elapsed:53
+[From WQTT broker] PUB:topic1:Hello from client 1 msg 188
+[To WQTT broker] PUBACK:topic1
+[From WQTT broker] PUB:topic5:Hello from client 5 msg 198
+[To WQTT broker] PUBACK:topic5
+[From WQTT broker] PUB:topic3:Hello from client 3 msg 198
+[To WQTT broker] PUBACK:topic3
+[From WQTT broker] PUB:topic2:Hello from client 2 msg 198
+[To WQTT broker] PUBACK:topic2
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 189
+Published: PUB:topic1:Hello from client 1 msg 189
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 189
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 189
+<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 189
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 190
+Published: PUB:topic1:Hello from client 1 msg 190
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 190
+[To WQTT broker] PUB:topic1:Hello from client 1 msg 190
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
+Disconnected from WQTT broker
