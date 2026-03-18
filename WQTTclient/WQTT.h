@@ -10,16 +10,22 @@
 
 // ================== Globals ==================
 static bool Serial_flag = true;               // enable serial prints
+static bool encryption_flag = false;           // must match on both sides
+static bool logReconnectTime_flag = true;     // enable reconnect_time measurement
+static bool logResubTime_flag = true;         // enable resub_time measurement
 static WebSocketsClient wsClient;             // for client
 static WebSocketsServer wsBroker(WQTT_PORT);  // for broker
 static String msgWQTT = "";                   // last payload
-bool isWQTTbroker_flag = false;               // used on client and broker
+bool isWQTTbroker_flag = false;               // used on client and broker. will be dynamically updated
 static bool WSconnected_flag = false;         // used on client side
-static bool encryption_flag = true;           // must match on both sides
-int malformedCount = 0;                       // used on client only
-
+static bool unlimited_SUB_UNSUB_flag = true;  // used on client side to enable unlimited try for SUB and UNSUB until ACK-ed
 String secretKey = "1234567890abcdef";        // 16 bytes for AES-128
-String iv = "abcdef1234567890";               // 16 bytes IV
+String iv = "";                               // let encryption generate it automatically.
+unsigned long WQTT_process_ms = 200; // must not be 0
+unsigned int resend_slowdown = (WQTT_process_ms >= 1000) ? 1 : (1000 / WQTT_process_ms);
+uint16_t resend_amount = 16;
+
+//[SUGGESTION] For future WQTT versions, consider using compact binary frames with short topic IDs to reduce overhead and improve extensibility. Currently messages are human-readable for simplicity and easier debugging.
 
 struct topicListWQTT_struct {
     uint8_t clientNum;       // used on broker side only
@@ -30,8 +36,15 @@ struct topicListWQTT_struct {
 };
 static std::vector<topicListWQTT_struct> topicListWQTT;
 
-int resend_slowdown = 200;
+struct WQTT_ClientInfo {
+    uint8_t clientNum;
+    IPAddress ip;
+};
+std::vector<WQTT_ClientInfo> connectedClients;
+
 unsigned long tic = 0; // for RTT measurement only
+unsigned long reconnect_time = 0;
+unsigned long resub_time = 0;
 
 // ================== Helpers ==================
 inline void charCopy(char *dest, const String &src, size_t destSize) {
@@ -41,23 +54,26 @@ inline void charCopy(char *dest, const String &src, size_t destSize) {
 }
 
 // ================== Common functions ==================
-inline void WQTT_publish_func(String msg, uint8_t clientNum = 255) {
+inline void WQTT_publish_func(String msg, bool firstSend=false, uint8_t clientNum = 255) {
     if (!isWQTTbroker_flag && !WSconnected_flag) return; // if this is a client and disconnected, return
   
     String msg_ori = msg;
-    if(msg.startsWith("PUB:")){ // set client/broker PUB unacknowledged
+    if(firstSend && msg.startsWith("PUB:")){ // set client/broker PUB unacknowledged
       int firstColon = msg.indexOf(':', 4);
       if (firstColon > 0) {
           String pubTopic = msg.substring(4, firstColon);
           String pubMsg = msg.substring(firstColon + 1);
           for (auto &t : topicListWQTT) if (strcmp(t.topic, pubTopic.c_str()) == 0){
-            charCopy(t.topicMsg, msg, sizeof(t.topicMsg));
-            if(t.resend_count==0) t.resend_count=resend_slowdown*16-1; // resend_count 16 times. multiply X to skip X everytime (like a timeout/slowdown mechanism)
+            charCopy(t.topicMsg, msg, sizeof(t.topicMsg)); // may be duplicated. keep here
+            t.resend_count=resend_slowdown*resend_amount-1; // resend_count X times. multiply X to skip X everytime (like a slowdown mechanism)
           }
       }
     }
 
-    if (encryption_flag) msg = aesEncrypt(secretKey, iv, msg);
+    if (encryption_flag) {
+        iv = generateNonce();
+        msg = aesEncrypt(secretKey, iv, msg);
+    }
 
     if (isWQTTbroker_flag) {
         if (clientNum != 255) {
@@ -77,10 +93,9 @@ inline void WQTT_publish_func(String msg, uint8_t clientNum = 255) {
 inline String WQTT_process_func() {
     msgWQTT = "";
     if (isWQTTbroker_flag) {
-        if (encryption_flag && (millis() > nonceExpiry || currentNonce == "")) generateNonce();
         for (auto &t : topicListWQTT) {
             if (strncmp(t.topicMsg, "PUB:", 4) == 0 && t.resend_count > 0 && t.resend_count % resend_slowdown == 0) {
-                WQTT_publish_func(String(t.topicMsg),t.clientNum);
+                WQTT_publish_func(String(t.topicMsg),false, t.clientNum);
                 t.resend_count--;
             }
         }
@@ -89,13 +104,13 @@ inline String WQTT_process_func() {
         if (WSconnected_flag) {
             for (auto &t : topicListWQTT) {
                 if (t.resend_count > 0){
+                    t.resend_count--;
                     if(t.resend_count % resend_slowdown == 0) {
                       if (!t.subscribed_flag) 
-                          if (strcmp(t.topicMsg, "UNSUB") == 0)   WQTT_publish_func("UNSUB:" + String(t.topic));
-                          else                                    WQTT_publish_func("SUB:" + String(t.topic));
-                      if (strncmp(t.topicMsg, "PUB:", 4) == 0)    WQTT_publish_func(String(t.topicMsg));
+                          if (strcmp(t.topicMsg, "UNSUB") == 0){   WQTT_publish_func("UNSUB:" + String(t.topic)); if(unlimited_SUB_UNSUB_flag) t.resend_count=resend_slowdown*resend_amount-1; }
+                          else{                                    WQTT_publish_func("SUB:" + String(t.topic));   if(unlimited_SUB_UNSUB_flag) t.resend_count=resend_slowdown*resend_amount-1; }
+                      else if (strncmp(t.topicMsg, "PUB:", 4) == 0)    WQTT_publish_func(String(t.topicMsg));
                     }
-                    t.resend_count--;
                 }
             }
         }
@@ -111,7 +126,7 @@ inline void WQTT_clientSubscribeTopic_func(const String &topic) {
 
     topicListWQTT_struct tmp{};
     tmp.clientNum = 0;
-    tmp.resend_count = resend_slowdown * 16;
+    tmp.resend_count = resend_slowdown * resend_amount;
     tmp.subscribed_flag = false;
     tmp.topicMsg[0] = '\0';
     charCopy(tmp.topic, topic, sizeof(tmp.topic));
@@ -123,7 +138,7 @@ inline void WQTT_clientUnSubscribeTopic_func(const String &topic) {
         for (auto &t : topicListWQTT) {
             if (strcmp(t.topic, topic.c_str()) == 0) {
                 t.subscribed_flag = false;
-                t.resend_count = resend_slowdown * 16;
+                t.resend_count = resend_slowdown * resend_amount;
                 charCopy(t.topicMsg, "UNSUB", sizeof(t.topicMsg));
                 if (Serial_flag) Serial.println("[Marked for UNSUB] " + topic);
                 return;
@@ -158,13 +173,13 @@ inline void WQTT_brokerHandleMessage_func(uint8_t num, String msg) {
                 if (strcmp(t2.topic, subTopic.c_str()) == 0 && strlen(t2.topicMsg) > 0) { 
                     Serial.print(t2.topicMsg); Serial.println("<<<< copied");
                     charCopy(tmp.topicMsg, t2.topicMsg, sizeof(tmp.topicMsg)); // copy message
-                    tmp.resend_count=resend_slowdown*16; // enable send
+                    tmp.resend_count=resend_slowdown*resend_amount; // enable send
                     break;
                 }
             }
             topicListWQTT.push_back(tmp);
         }
-        WQTT_publish_func("SUBACK:" + subTopic, num);
+        WQTT_publish_func("SUBACK:" + subTopic, false, num);
     }
     else if (msg.startsWith("UNSUB:")) {
         String unsubTopic = msg.substring(6);
@@ -172,17 +187,18 @@ inline void WQTT_brokerHandleMessage_func(uint8_t num, String msg) {
             [&](const topicListWQTT_struct &t) {
                 return t.clientNum == num && strcmp(t.topic, unsubTopic.c_str()) == 0;
             }), topicListWQTT.end());
-        WQTT_publish_func("UNSUBACK:" + unsubTopic, num);
+        WQTT_publish_func("UNSUBACK:" + unsubTopic, false, num);
     }
     else if (msg.startsWith("PUB:")) {
         int firstColon = msg.indexOf(':', 4);
         if (firstColon > 0) {
             String topic = msg.substring(4, firstColon);
-            String message = msg.substring(firstColon + 1);
-            WQTT_publish_func("PUBACK:" + topic, num);
+            //String message = msg.substring(firstColon + 1);
+            WQTT_publish_func("PUBACK:" + topic, false, num);
             for (auto &t : topicListWQTT) {
                 if (strcmp(t.topic, topic.c_str()) == 0) {
-                    WQTT_publish_func(msg, t.clientNum);
+                    charCopy(t.topicMsg, msg, sizeof(t.topicMsg));
+                    WQTT_publish_func(msg, false, t.clientNum);
                 }
             }
         }
@@ -195,8 +211,8 @@ inline void WQTT_brokerHandleMessage_func(uint8_t num, String msg) {
             }
         }
     }
-    else if (msg == "INCORRECT_NONCE") {
-        WQTT_publish_func("NACK", num);
+    else if (msg == "REPLAY") {
+        WQTT_publish_func("NACK", false, num);
     }
 }
 
@@ -216,11 +232,26 @@ inline void WQTT_brokerEventHandler_func(uint8_t num, WStype_t type, uint8_t *pa
                 [num](const topicListWQTT_struct &t) { return t.clientNum == num; }),
                 topicListWQTT.end());
             topicListWQTT.shrink_to_fit();
+
+            // REMOVE CLIENT IP FROM LIST
+            connectedClients.erase(
+                std::remove_if(connectedClients.begin(), connectedClients.end(),
+                    [num](const WQTT_ClientInfo &c) {
+                        return c.clientNum == num;
+                    }),
+                connectedClients.end()
+            );
+            connectedClients.shrink_to_fit();
             break;
 
         case WStype_CONNECTED: {
             IPAddress ip = wsBroker.remoteIP(num);
             if (Serial_flag) Serial.printf("[Client %u] Connected from %s\n", num, ip.toString().c_str());
+            // ADD TO CONNECTED CLIENT LIST
+            WQTT_ClientInfo client;
+            client.clientNum = num;
+            client.ip = ip;
+            connectedClients.push_back(client);
         } break;
 
         case WStype_TEXT: {
@@ -256,13 +287,18 @@ inline void WQTT_clientEventHandler_func(WStype_t type, uint8_t *payload, size_t
     switch (type) {
         case WStype_DISCONNECTED:
             if (Serial_flag) Serial.println("Disconnected from WQTT broker");
-            for (auto &t : topicListWQTT) { t.subscribed_flag = false; t.resend_count = resend_slowdown * 16; }
+            for (auto &t : topicListWQTT) { t.subscribed_flag = false; t.resend_count = resend_slowdown * resend_amount; }
             WSconnected_flag = false;
             break;
 
         case WStype_CONNECTED:
+            if(reconnect_time!=0 && logReconnectTime_flag){
+                Serial.println("reconnect_time (ms) = "+String(millis()-reconnect_time));
+            }
+            reconnect_time = 0;
             if (Serial_flag) Serial.println("Connected to WQTT broker");
             WSconnected_flag = true;
+            resub_time = millis();
             break;
 
         case WStype_TEXT: {
@@ -272,7 +308,8 @@ inline void WQTT_clientEventHandler_func(WStype_t type, uint8_t *payload, size_t
             if (Serial_flag) Serial.println("[From WQTT broker] " + msg);
 
             if (msg.startsWith("SUBACK:")) {
-                malformedCount = 0;
+                if(resub_time!=0 && logResubTime_flag) Serial.println("resub_time (ms) = "+String(millis()-resub_time));
+                resub_time = 0;
                 String topic = msg.substring(7);
                 for (auto &t : topicListWQTT) if (strcmp(t.topic, topic.c_str()) == 0){
                   t.subscribed_flag = true;
@@ -280,36 +317,32 @@ inline void WQTT_clientEventHandler_func(WStype_t type, uint8_t *payload, size_t
                 }
             }
             else if (msg.startsWith("UNSUBACK:")) {
-                malformedCount = 0;
                 String topic = msg.substring(9);
                 topicListWQTT.erase(std::remove_if(topicListWQTT.begin(), topicListWQTT.end(),
                     [&](const topicListWQTT_struct &t) { return strcmp(t.topic, topic.c_str()) == 0; }),
                     topicListWQTT.end());
             }
             else if (msg.startsWith("PUB:")) {
-                malformedCount = 0;
-                int colon_index = msg.indexOf(':', 4);
-                if (colon_index > 0) {
-                    String topic = msg.substring(4, colon_index);
+                int firstColon = msg.indexOf(':', 4);
+                if (firstColon > 0) {
+                    String topic = msg.substring(4, firstColon);
+                    //String message = msg.substring(firstColon + 1);
+                    for (auto &t : topicListWQTT) {
+                      if (strcmp(t.topic, topic.c_str()) == 0) {
+                          charCopy(t.topicMsg, msg, sizeof(t.topicMsg));
+                      }
+                    }
                     WQTT_publish_func("PUBACK:" + topic);
                 }
             }
             else if (msg.startsWith("PUBACK:")) {
-                malformedCount = 0;
                 if (tic != 0) Serial.println("Elapsed:" + String(millis() - tic));
                 tic = 0;
                 String topic = msg.substring(7);
                 for (auto &t : topicListWQTT) if (strcmp(t.topic, topic.c_str()) == 0) t.resend_count = 0;
             }
-            else if (msg=="NACK") {
-                malformedCount = 0;
-                for (auto &t : topicListWQTT) if (t.resend_count > 0) {
-                  int remainder = t.resend_count % resend_slowdown;
-                  // Check if it's NOT within ±2 of a multiple of resend_slowdown to avoid multiple NACK sent too fast
-                  if (remainder > 2 && remainder < (resend_slowdown - 2)) {
-                    t.resend_count -= remainder;  // trigger immediate resend
-                  }
-                }
+            else if (msg=="REPLAY") {
+                WQTT_publish_func("NACK");
             }
         } break;
 
@@ -318,7 +351,8 @@ inline void WQTT_clientEventHandler_func(WStype_t type, uint8_t *payload, size_t
 }
 
 inline void WQTT_initClient_func(const char *broker) {
-    if (Serial_flag) Serial.println("Connecting to server " + String(broker));
+    reconnect_time = millis();
+    if (Serial_flag) Serial.println("Connecting to WQTT broker " + String(broker));
     wsClient.begin(broker, WQTT_PORT, "/");
     wsClient.onEvent([](WStype_t type, uint8_t *payload, size_t length) {
         WQTT_clientEventHandler_func(type, payload, length);

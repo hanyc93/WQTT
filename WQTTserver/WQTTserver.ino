@@ -14,6 +14,19 @@ bool timerRunning = false;
 RTC_DATA_ATTR int cycleCount = 0;
 RTC_DATA_ATTR bool autoResendMode = false;
 
+// RAM (Optional)
+#include "esp_system.h"
+unsigned logRAM_timer = 0;
+void logRAM() {
+    uint32_t freeHeap = ESP.getFreeHeap();
+    uint32_t minHeap = ESP.getMinFreeHeap();
+    Serial.print("Free Heap: ");
+    Serial.print(freeHeap);
+    Serial.print(" bytes | Min Heap: ");
+    Serial.println(minHeap);
+    logRAM_timer = millis();
+}
+
 void setup() {
   Serial.begin(115200);
   delay(100);
@@ -91,21 +104,25 @@ void setup() {
   Serial.println("Server started...");
   Serial.print("Server IP address: "); Serial.println(WiFi.localIP());
   Serial.println("=================================");
+  reconnect_time = millis();
   WQTT_initBroker_func();
   timer = millis();
 
   cycleCount++;
 }
 
+unsigned long WQTT_process_ms_timer = 0;
 void loop() {
-  msgWQTT = WQTT_process_func();
-  delay(10);
+  if(millis()-WQTT_process_ms_timer>WQTT_process_ms){
+    WQTT_process_ms_timer = millis();
+    msgWQTT = WQTT_process_func();
+  }
   
   if (Serial.available() > 0 || (autoResendMode && millis()-timer>60000)) {
     autoResendMode = false;
     char receivedChar = Serial.read();  // Read the incoming character (optional)
     String pubMsg = "PUB:topic0:hi";
-    WQTT_publish_func(pubMsg);
+    WQTT_publish_func(pubMsg,true); // client sends to broker method. if use by bbroker, is broadcast.
     
     timer = millis();
     timerRunning = true;
@@ -124,4 +141,6 @@ void loop() {
     timerRunning = false;
     timer = millis();
   }
+
+  if(millis()-logRAM_timer>5000 && millis()-timer<60000) logRAM();
 }

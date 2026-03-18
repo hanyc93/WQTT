@@ -103,6 +103,7 @@ void setup() {
   WQTT_serverIP = serverIP.toString();
 
   // Init WQTT
+  reconnect_time = millis();
   WQTT_initClient_func(WQTT_serverIP.c_str());
 
   // Subscribe to topics
@@ -128,6 +129,7 @@ String pubMsg = "";
 
 unsigned long timer = 0;
 bool timerRunning = false;
+unsigned long WQTT_process_ms_timer = 0;
 void loop() {
   
   static int sequenceNum_local = 1;
@@ -139,7 +141,10 @@ void loop() {
   unsigned long timer_now = millis();
 
   // Process incoming message
-  msgWQTT = WQTT_process_func();
+  if(timer_now-WQTT_process_ms_timer>WQTT_process_ms){
+    WQTT_process_ms_timer = timer_now;
+    msgWQTT = WQTT_process_func();
+  }
 
   if (msgWQTT.startsWith("PUB:topic0")) {
     // Start condition from topic0 message
@@ -159,6 +164,9 @@ void loop() {
     Serial.println("=================================");
     Serial.println("<<<<<<<<<<<<<<<<<<<<<<<<<<< New cycle started >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>");
   }
+  else if (msgWQTT.startsWith("RESTART")) {
+    ESP.restart();
+  }
 
   // Wait for publish interval (cycle window)
   if (start_flag && timer_now - timer_prev >= publishInterval && sequenceNum_local <= numCycles) {
@@ -172,7 +180,7 @@ void loop() {
   if (start_flag && !sent_flag && timer_now - timer_prev >= nextSend && sequenceNum_local <= numCycles) {
     pubMsg = "PUB:topic" + String(clientID) + ":Hello from client " + String(clientID) + " msg " + String(sequenceNum++);
     sequenceNum_local++;
-    WQTT_publish_func(pubMsg);
+    WQTT_publish_func(pubMsg,true);
     sent_flag = true;
     Serial.println("Published: " + pubMsg);
   }

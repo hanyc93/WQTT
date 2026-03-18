@@ -1,170 +1,174 @@
 #ifndef ENCRYPTION_H
 #define ENCRYPTION_H
 
+#define NONCE_ACCEPT_WINDOW 50
+
 #include <Arduino.h>
 #include <vector>
 #include <ctype.h>
-#include "mbedtls/aes.h"
+#include <string.h>
+#include "mbedtls/gcm.h"
+#include <WiFi.h>
+
 extern bool isWQTTbroker_flag;
 
 // =======================================================
-// ---------- Nonce Handling ----------
+// ---------- Nonce Handling (AEAD requires uniqueness)
 // =======================================================
-static String currentNonce = "0000000000000000";
-static unsigned long nonceExpiry = 0;
-static const unsigned long NONCE_VALID_MS = 65000; // default nonce validity duration
+static const size_t GCM_NONCE_SIZE = 12;
+static const size_t GCM_TAG_SIZE = 16;
 
-// Generate random nonce
-inline String generateNonce(size_t length = 16) {
-  String nonce; nonce.reserve(length);
-  for (size_t i = 0; i < length; i++) {
-    char c;
-    do { c = (char)random(33, 126); } while (c == '|');
-    nonce += c;
-  }
-  currentNonce = nonce;
-  nonceExpiry = millis() + NONCE_VALID_MS;
-  return nonce;
+// ---------- Device & Counter ----------
+static uint32_t getDeviceId() {
+    uint8_t mac[6];
+    WiFi.macAddress(mac);
+    uint32_t id = ((uint32_t)mac[0] << 24) | ((uint32_t)mac[1] << 16) |
+                  ((uint32_t)mac[2] << 8)  | ((uint32_t)mac[3]);
+    id ^= ((uint32_t)mac[4] << 8) | ((uint32_t)mac[5]);
+    return id;
+}
+static uint32_t deviceId = getDeviceId();
+static uint64_t messageCounter = 0;          // local counter for outgoing messages & counter for replay prevention
+
+inline void initNonceSystem() {
+    if (deviceId == 0) {
+        uint64_t mac = ESP.getEfuseMac();
+        deviceId = (uint32_t)(mac & 0xFFFFFFFF);
+    }
+}
+
+// ---------- Generate 12-byte nonce ----------
+inline String generateNonce() {
+    initNonceSystem();
+    messageCounter++;
+    uint8_t nonce[GCM_NONCE_SIZE];
+    memcpy(nonce, &deviceId, 4);
+    memcpy(nonce + 4, &messageCounter, 8);
+    String nonceStr;
+    for (size_t i = 0; i < GCM_NONCE_SIZE; i++) nonceStr += (char)nonce[i];
+    return nonceStr;
 }
 
 // =======================================================
 // ---------- Helpers ----------
-// =======================================================
 inline uint8_t fromHexNibble(char c) {
-  if (c >= '0' && c <= '9') return (uint8_t)(c - '0');
-  c = toupper(c);
-  if (c >= 'A' && c <= 'F') return (uint8_t)(10 + (c - 'A'));
-  return 0;
+    if (c >= '0' && c <= '9') return (uint8_t)(c - '0');
+    c = toupper(c);
+    if (c >= 'A' && c <= 'F') return (uint8_t)(10 + (c - 'A'));
+    return 0;
 }
 
 inline String hexEncode(const uint8_t* data, size_t len) {
-  String out; out.reserve(len * 2);
-  for (size_t i = 0; i < len; i++) {
-    char b[3];
-    sprintf(b, "%02X", data[i]);
-    out += b;
-  }
-  return out;
+    String out; out.reserve(len*2);
+    for (size_t i = 0; i < len; i++) {
+        char b[3]; sprintf(b,"%02X",data[i]); out += b;
+    }
+    return out;
 }
 
 inline bool hexDecode(const String& hex, std::vector<uint8_t>& out) {
-  if (hex.length() % 2 != 0) return false;
-  out.resize(hex.length() / 2);
-  for (size_t i = 0; i < out.size(); i++) {
-    uint8_t hi = fromHexNibble(hex[2*i]);
-    uint8_t lo = fromHexNibble(hex[2*i+1]);
-    out[i] = (uint8_t)((hi << 4) | lo);
-  }
-  return true;
+    if (hex.length()%2!=0) return false;
+    out.resize(hex.length()/2);
+    for (size_t i=0;i<out.size();i++) {
+        out[i] = (fromHexNibble(hex[2*i]) << 4) | fromHexNibble(hex[2*i+1]);
+    }
+    return true;
 }
 
 inline String bytesToString(const uint8_t* data, size_t len) {
-  String s; s.reserve(len);
-  for (size_t i = 0; i < len; i++) s += (char)data[i];
-  return s;
-}
-
-inline bool ivToBytes(const String& iv, uint8_t ivBuf[16]) {
-  if (iv.length() == 16) {
-    memcpy(ivBuf, iv.c_str(), 16);
-    return true;
-  }
-  if (iv.length() == 32) {
-    std::vector<uint8_t> tmp;
-    if (!hexDecode(iv, tmp) || tmp.size() != 16) return false;
-    memcpy(ivBuf, tmp.data(), 16);
-    return true;
-  }
-  return false;
+    String s; s.reserve(len);
+    for (size_t i=0;i<len;i++) s += (char)data[i];
+    return s;
 }
 
 inline int keyBitsFromLen(size_t len) {
-  if (len == 16) return 128;
-  if (len == 24) return 192;
-  if (len == 32) return 256;
-  return (int)len * 8;
+    if (len==16) return 128;
+    if (len==24) return 192;
+    if (len==32) return 256;
+    return (int)len*8;
 }
 
-  
+// ---------- Convert nonce string to bytes ----------
+inline bool nonceToBytes(const String& nonceStr, uint8_t nonce[GCM_NONCE_SIZE]) {
+    if (nonceStr.length()==GCM_NONCE_SIZE) {
+        memcpy(nonce, nonceStr.c_str(), GCM_NONCE_SIZE);
+        return true;
+    }
+    if (nonceStr.length()==GCM_NONCE_SIZE*2) {
+        std::vector<uint8_t> tmp;
+        if (!hexDecode(nonceStr,tmp)) return false;
+        if (tmp.size()!=GCM_NONCE_SIZE) return false;
+        memcpy(nonce,tmp.data(),GCM_NONCE_SIZE);
+        return true;
+    }
+    return false;
+}
+
 // =======================================================
-// ---------- AES CBC w/ PKCS#7 ----------
+// ---------- AES-GCM Encryption ----------
+inline String aesEncrypt(const String &key, const String &nonceStr, const String &input) {
+    uint8_t nonce[GCM_NONCE_SIZE];
+    if(!nonceToBytes(nonceStr,nonce)) return "";
+
+    mbedtls_gcm_context gcm; mbedtls_gcm_init(&gcm);
+    int keyBits = keyBitsFromLen(key.length());
+    if(mbedtls_gcm_setkey(&gcm, MBEDTLS_CIPHER_ID_AES, (const unsigned char*)key.c_str(), keyBits)!=0){
+        mbedtls_gcm_free(&gcm); return "";
+    }
+
+    size_t len = input.length();
+    std::vector<uint8_t> cipher(len);
+    uint8_t tag[GCM_TAG_SIZE];
+
+    if(mbedtls_gcm_crypt_and_tag(&gcm, MBEDTLS_GCM_ENCRYPT, len, nonce, GCM_NONCE_SIZE,
+        NULL,0,(const unsigned char*)input.c_str(), cipher.data(), GCM_TAG_SIZE, tag)!=0){
+        mbedtls_gcm_free(&gcm); return "";
+    }
+
+    mbedtls_gcm_free(&gcm);
+    String out; out.reserve((GCM_NONCE_SIZE+len+GCM_TAG_SIZE)*2);
+    out += hexEncode(nonce,GCM_NONCE_SIZE);
+    out += hexEncode(cipher.data(),cipher.size());
+    out += hexEncode(tag,GCM_TAG_SIZE);
+    return out;
+}
+
 // =======================================================
-inline String aesEncrypt(const String &key, const String &iv, const String &input) {
-  
-  String msg = currentNonce + "|||" + input;  // full plaintext with nonce
-  
-  uint8_t ivBuf[16];
-  if (!ivToBytes(iv, ivBuf)) return String("");
-
-  const int keyBits = keyBitsFromLen(key.length());
-  mbedtls_aes_context aes;
-  mbedtls_aes_init(&aes);
-  if (mbedtls_aes_setkey_enc(&aes, (const unsigned char*)key.c_str(), keyBits) != 0) {
-    mbedtls_aes_free(&aes);
-    return String("");
-  }
-
-  const size_t inLen = msg.length(); // use full message length
-  const uint8_t pad = 16 - (inLen % 16);
-  const size_t total = inLen + pad;
-
-  std::vector<uint8_t> plain(total);
-  memcpy(plain.data(), msg.c_str(), inLen);
-  for (size_t i = inLen; i < total; i++) plain[i] = pad; // PKCS#7 padding
-
-  std::vector<uint8_t> cipher(total);
-  if (mbedtls_aes_crypt_cbc(&aes, MBEDTLS_AES_ENCRYPT, total, ivBuf,
-                            plain.data(), cipher.data()) != 0) {
-    mbedtls_aes_free(&aes);
-    return String("");
-  }
-
-  mbedtls_aes_free(&aes);
-  return hexEncode(cipher.data(), cipher.size());
+// ---------- AES-GCM Decryption with monotonic counter ----------
+inline bool extractCounterFromNonce(const uint8_t nonce[GCM_NONCE_SIZE], uint64_t &counterOut){
+    memcpy(&counterOut, nonce+4, 8);
+    return true;
 }
 
-inline String aesDecrypt(const String &key, const String &iv, const String &inputHex) {
-  std::vector<uint8_t> cipher;
-  if (!hexDecode(inputHex, cipher) || cipher.empty() || (cipher.size() % 16) != 0) {
-    return String("");
-  }
+inline String aesDecrypt(const String &key, const String &iv_unused, const String &inputHex) {
+    std::vector<uint8_t> data;
+    if(!hexDecode(inputHex,data)) return "";
+    if(data.size() < (GCM_NONCE_SIZE+GCM_TAG_SIZE)) return "";
 
-  uint8_t ivBuf[16];
-  if (!ivToBytes(iv, ivBuf)) return String("");
-  
-  const int keyBits = keyBitsFromLen(key.length());
-  mbedtls_aes_context aes;
-  mbedtls_aes_init(&aes);
-  if (mbedtls_aes_setkey_dec(&aes, (const unsigned char*)key.c_str(), keyBits) != 0) {
-    mbedtls_aes_free(&aes);
-    return String("");
-  }
+    uint8_t *nonce = data.data();
+    uint8_t *tag   = data.data() + data.size() - GCM_TAG_SIZE;
+    uint8_t *cipher= data.data() + GCM_NONCE_SIZE;
+    size_t cipherLen = data.size() - GCM_NONCE_SIZE - GCM_TAG_SIZE;
 
-  std::vector<uint8_t> out(cipher.size());
-  if (mbedtls_aes_crypt_cbc(&aes, MBEDTLS_AES_DECRYPT, cipher.size(), ivBuf,
-                            cipher.data(), out.data()) != 0) {
-    mbedtls_aes_free(&aes);
-    return String("");
-  }
-  mbedtls_aes_free(&aes);
+    mbedtls_gcm_context gcm; mbedtls_gcm_init(&gcm);
+    int keyBits = keyBitsFromLen(key.length());
+    if(mbedtls_gcm_setkey(&gcm, MBEDTLS_CIPHER_ID_AES,(const unsigned char*)key.c_str(), keyBits)!=0){
+        mbedtls_gcm_free(&gcm); return "";
+    }
 
-  uint8_t pad = out.back();
-  if (pad == 0 || pad > 16 || pad > out.size()) return String("");
-  for (size_t i = 0; i < pad; i++) {
-    if (out[out.size() - 1 - i] != pad) return String("");
-  }
-  const size_t realLen = out.size() - pad;
+    std::vector<uint8_t> plain(cipherLen);
+    int result = mbedtls_gcm_auth_decrypt(&gcm,cipherLen,nonce,GCM_NONCE_SIZE,NULL,0,tag,GCM_TAG_SIZE,cipher,plain.data());
+    mbedtls_gcm_free(&gcm);
+    if(result!=0) return "AUTH_FAILED";
 
-  String fullMsg = bytesToString(out.data(), realLen);
+    // ---------- Replay Prevention ----------
+    uint64_t messageCounter_rx = 0;
+    extractCounterFromNonce(nonce, messageCounter_rx);
+    
+    if(messageCounter_rx+NONCE_ACCEPT_WINDOW >= messageCounter) messageCounter = messageCounter_rx;  // update local counter using received message
+    else                                                        return "REPLAY";                     // counter lower than expected -> replay
 
-  // Extract nonce
-  int nonce_index = fullMsg.indexOf("|||");
-  if (nonce_index < 0) return String("MALFORMED");   // malformed. return.
-  
-  String extracted_nonce = fullMsg.substring(0, nonce_index);
-  if(isWQTTbroker_flag){ if(extracted_nonce!=currentNonce) return String("INCORRECT_NONCE"); }
-  else currentNonce = extracted_nonce;
-  return fullMsg.substring(nonce_index + 3); // retrieve message by removing nonce and |||
+    return bytesToString(plain.data(), cipherLen);
 }
 
-#endif // ENCRYPTION_H
+#endif
